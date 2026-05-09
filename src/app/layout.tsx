@@ -1,20 +1,16 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Tajawal } from "next/font/google";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const tajawal = Tajawal({
+  subsets: ["arabic"],
+  weight: ["400", "500", "700", "800"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Complete Microblading Protocol",
-  description: "Professional procedure - 12 essential steps - Maximum safety - Guaranteed result",
+  title: "ميكروبليدنغ — البروتوكول الكامل",
+  description: "إجراء احترافي - 12 خطوة أساسية - أقصى درجات الأمان - نتيجة مضمونة",
 };
 
 export default function RootLayout({
@@ -24,10 +20,11 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="ar"
+      dir="rtl"
+      className="h-full antialiased"
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className={`${tajawal.className} min-h-full flex flex-col`}>{children}</body>
     </html>
   );
 }

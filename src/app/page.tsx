@@ -18,99 +18,99 @@ interface ProtocolStep {
 const protocolSteps: ProtocolStep[] = [
   {
     id: 1,
-    title: "Prepare Equipment and Workspace",
-    duration: "5 min",
+    title: "تحضير المعدات ومساحة العمل",
+    duration: "5 د",
     image: "/images/step-1.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/step%200-EUDsvPUOAsZdrbjmyf3xEK2qgl9SiT.mp4",
-    description: "Sterilize all tools and surfaces, verify the complete equipment checklist",
+    description: "قومي بتعقيم جميع الأدوات والأسطح، وتحققي من قائمة المعدات الكاملة",
   },
   {
     id: 2,
-    title: "Hand Disinfection",
-    duration: "2 min",
+    title: "تطهير اليدين",
+    duration: "2 د",
     image: "/images/step-2.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/step%201%20%282%29-iQcf3vAA2ig7L7oOe9YKRaYaQ65EDP.mp4",
-    description: "Mandatory surgical handwashing, drying with sterile towel",
+    description: "غسيل اليدين الجراحي إلزامي، ثم التجفيف بمنشفة معقمة",
   },
   {
     id: 3,
-    title: "Skin Preparation",
-    duration: "5 min",
+    title: "تحضير البشرة",
+    duration: "5 د",
     image: "/images/step-3.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Design%20sans%20titre%20%2814%29%20%28online-video-cutter.com%29-pxYJ8Em18CtnzI3NyoaHMnkpO6aFxM.mp4",
-    description: "Start by thoroughly cleaning the eyebrow area. Remove all makeup, oil, or dirt to have clean skin before beginning.",
+    description: "ابدئي بتنظيف منطقة الحاجبين تنظيفاً دقيقاً. أزيلي كل أثر للمكياج أو الزيت أو الأوساخ للحصول على بشرة نظيفة قبل البدء.",
   },
   {
     id: 4,
-    title: "Anesthesia",
-    duration: "30 min",
+    title: "التخدير",
+    duration: "30 د",
     image: "/images/step-4.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Design%20sans%20titre%20%2815%29%20%28online-video-cutter.com%29-uJPPnb1G0ARzgCxN2Lw8usGuCtdF5A.mp4",
-    description: "Apply a numbing cream to the eyebrows to reduce pain. Leave it on for approximately 30 minutes.",
+    description: "ضعي كريماً مخدراً على الحاجبين لتخفيف الألم. اتركيه لمدة 30 دقيقة تقريباً.",
   },
   {
     id: 5,
-    title: "Taking Measurements",
-    duration: "10 min",
+    title: "أخذ القياسات",
+    duration: "10 د",
     image: "/images/step-5.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Design%20sans%20titre%20%2816%29%20%28online-video-cutter.com%29-0D555SBa04Vwm3y1r16a75F7uNwwNo.mp4",
-    description: "Use a white eyebrow pencil or makeup pencil to mark the key reference points. Use an eyebrow ruler (or eyebrow compass) to precisely determine the start, arch, and end of each eyebrow. Measure carefully to ensure perfect symmetry between both eyebrows.",
+    description: "استخدمي قلم حواجب أبيض أو قلم مكياج لتحديد نقاط المرجع الأساسية. استعيني بمسطرة الحواجب (أو فرجار الحواجب) لتحديد بداية وقوس ونهاية كل حاجب بدقة. قيسي بعناية لضمان تماثل تام بين الحاجبين.",
   },
   {
     id: 6,
-    title: "Eyebrow Design",
-    duration: "10 min",
+    title: "تصميم الحاجبين",
+    duration: "10 د",
     image: "/images/step-6.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Design%20sans%20titre%20%2817%29%20%28online-video-cutter.com%29%20%281%29%20%281%29-JvmBObVgrLjd7CpirGV63Z20QyrBpO.mp4",
-    description: "Discuss with the client the desired eyebrow shape and thickness. Precisely trace the final eyebrow contour using a specialized pencil. Draw the definitive shape following the reference points established in the previous step. Ensure both eyebrows are perfectly symmetrical before proceeding with microblading.",
+    description: "ناقشي مع العميلة شكل وسماكة الحاجبين المرغوب فيهما. ارسمي بدقة المحيط النهائي للحاجبين باستخدام قلم متخصص. ارسمي الشكل النهائي متبعةً نقاط المرجع التي تم تحديدها في الخطوة السابقة. تأكدي من أن الحاجبين متماثلان تماماً قبل المضي في الميكروبليدنغ.",
   },
   {
     id: 7,
-    title: "Start Microblading Strokes",
-    duration: "10 min",
+    title: "بدء ضربات الميكروبليدنغ",
+    duration: "10 د",
     image: "/images/step-7.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Designsanstitre19-ezgif.com-crop-video%20%281%29-O33amVNCF8lMc93bPWPncNXKBQMymR.mp4",
-    description: "Prepare the microblading tool with a sterile blade and pigment matched to the natural eyebrow color. Begin creating fine, precise strokes, mimicking the natural hair growth pattern. Work methodically following the pre-drawn contour, respecting the angle and natural direction of each hair for a realistic result.",
+    description: "حضّري أداة الميكروبليدنغ بشفرة معقمة وصبغة متناسقة مع لون الحاجبين الطبيعي. ابدئي برسم ضربات دقيقة ورفيعة، تحاكي نمط نمو الشعر الطبيعي. اعملي بمنهجية متبعةً المحيط المرسوم مسبقاً، مع احترام زاوية واتجاه كل شعرة طبيعياً للحصول على نتيجة واقعية.",
   },
   {
     id: 8,
-    title: "First Pigment Application",
-    duration: "5 min",
+    title: "تطبيق الصبغة الأول",
+    duration: "5 د",
     image: "/images/step-8.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Designsanstitre20-ezgif.com-crop-video-VuULhV4MX3U34TZEXxu9aF2qwTyJXf.mp4",
-    description: "Gently apply the pigment directly onto the freshly created strokes. Use a fine brush or sterilized applicator to work the pigment into each incision. Work methodically to ensure uniform saturation and allow optimal pigment absorption into the skin.",
+    description: "ضعي الصبغة بلطف مباشرةً على الضربات المرسومة حديثاً. استخدمي فرشاة دقيقة أو مطبّقاً معقماً لإدخال الصبغة في كل شق. اعملي بمنهجية لضمان تشبع موحد والسماح بامتصاص الصبغة بشكل أمثل في البشرة.",
   },
   {
     id: 9,
-    title: "Area Cleaning",
-    duration: "3 min",
+    title: "تنظيف المنطقة",
+    duration: "3 د",
     image: "/images/step-9.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Designsanstitre21-ezgif.com-crop-video-k6uNi4ecTobRYntkaxT8Ne3h6kyv5x.mp4",
-    description: "Gently clean the excess pigment with a cotton swab or soft wipe to reveal the initial result. Use light, precise movements so as not to disturb the freshly created strokes. This step allows you to evaluate the quality of the work and verify eyebrow symmetry before applying the healing cream.",
+    description: "نظّفي بلطف الصبغة الزائدة بعود قطني أو منديل ناعم لكشف النتيجة الأولية. استخدمي حركات خفيفة ودقيقة حتى لا تخلّي بالضربات المرسومة حديثاً. تتيح لكِ هذه الخطوة تقييم جودة العمل والتحقق من تماثل الحاجبين قبل تطبيق كريم الالتئام.",
   },
   {
     id: 10,
-    title: "Touch-ups and Finishing",
-    duration: "10 min",
+    title: "اللمسات الأخيرة والتشطيب",
+    duration: "10 د",
     image: "/images/step-10.png",
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Designsanstitre22-ezgif.com-crop-video-odIUQV487gQbQGlryj7z38lrlmjXsg.mp4",
-    description: "Carefully examine the initial result and make any necessary touch-ups. Add additional strokes in areas lacking density or definition. Refine existing contours to achieve perfect symmetry and a natural appearance. This final step ensures a professional and harmonious result.",
+    description: "افحصي النتيجة الأولية بعناية وقومي بأي لمسات ضرورية. أضيفي ضربات إضافية في المناطق التي تفتقر إلى الكثافة أو الوضوح. حسّني المحيط الموجود لتحقيق تماثل تام ومظهر طبيعي. تضمن هذه الخطوة الأخيرة نتيجة احترافية ومتناسقة.",
   },
   {
     id: 11,
-    title: "Final Result",
+    title: "النتيجة النهائية",
     duration: "",
     image: null,
     video: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Designsanstitre23-ezgif.com-crop-video-4EJZlx86JYvSQBBbwbiMRPwd9zWyHW.mp4",
-    description: "Here is the final result obtained after the complete microblading protocol application.",
+    description: "هذه هي النتيجة النهائية التي يتم الحصول عليها بعد تطبيق بروتوكول الميكروبليدنغ كاملاً.",
   },
   {
     id: 12,
-    title: "Full Video",
+    title: "الفيديو الكامل",
     duration: "",
     image: null,
     video: "vimeo:1115956913",
-    description: "Watch the complete microblading protocol in a single uninterrupted video.",
+    description: "شاهدي بروتوكول الميكروبليدنغ الكامل في فيديو واحد متواصل.",
   },
 ]
 
@@ -166,24 +166,24 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row justify-between items-center gap-3 sm:gap-0">
             <div className="flex flex-wrap gap-2 sm:gap-4 items-center">
               <h1 className="text-xl sm:text-2xl font-bold text-gray-800">
-                Complete Microblading Protocol
+                بروتوكول الميكروبليدنغ الكامل
               </h1>
               <p className="text-sm text-gray-600 max-w-2xl">
-                Follow these 12 professional steps to perform a complete microblading session from start to finish.
+                اتبعي هذه الخطوات الاحترافية الـ12 لإجراء جلسة ميكروبليدنغ كاملة من البداية إلى النهاية.
               </p>
             </div>
             <div className="flex items-center gap-3 sm:gap-4">
               <span className="text-xl sm:text-2xl font-bold text-gray-800">{currentStep + 1}/12</span>
               <div className="flex items-center gap-2 bg-gray-100 px-3 py-1 sm:px-4 sm:py-2 rounded-full">
                 <Clock size={14} className="sm:w-4 sm:h-4" />
-                <span className="text-sm sm:text-base font-semibold text-gray-700">90min</span>
+                <span className="text-sm sm:text-base font-semibold text-gray-700">90 د</span>
               </div>
             </div>
           </div>
 
           <div className="mt-4">
             <div className="flex items-center justify-between mb-2">
-              <span className="text-sm text-gray-600">Protocol progress</span>
+              <span className="text-sm text-gray-600">تقدّم البروتوكول</span>
               <span className="text-sm font-bold text-gray-800">
                 {Math.round(((currentStep + 1) / protocolSteps.length) * 100)}%
               </span>
@@ -211,11 +211,11 @@ export default function Home() {
                 size="default"
                 className="px-3 py-2 sm:px-4 sm:py-3 bg-[#000435] bg-gradient-to-r from-[#000435] to-[#CF9FFF] text-white border-none hover:from-[#000435]/90 hover:to-[#CF9FFF]/90 disabled:opacity-50 disabled:cursor-not-allowed text-sm sm:text-base shadow-lg disabled:opacity-30"
               >
-                <ChevronLeft size={18} className="sm:w-5 sm:h-5" />
+                <ChevronRight size={18} className="sm:w-5 sm:h-5" />
               </Button>
 
               <span className="text-sm font-semibold text-gray-700 px-2 hidden sm:block">
-                Step {currentStep + 1} of {protocolSteps.length}
+                الخطوة {currentStep + 1} من {protocolSteps.length}
               </span>
 
               <Button
@@ -225,7 +225,7 @@ export default function Home() {
                 size="default"
                 className="px-3 py-2 sm:px-4 sm:py-3 bg-[#000435] bg-gradient-to-r from-[#000435] to-[#CF9FFF] text-white border-none hover:from-[#000435]/90 hover:to-[#CF9FFF]/90 disabled:opacity-50 disabled:cursor-not-allowed text-sm sm:text-base shadow-lg disabled:opacity-30"
               >
-                <ChevronRight size={18} className="sm:w-5 sm:h-5" />
+                <ChevronLeft size={18} className="sm:w-5 sm:h-5" />
               </Button>
 
               <Button
@@ -298,7 +298,7 @@ export default function Home() {
               transition={{ duration: 0.5 }}
               className="bg-white rounded-2xl p-4 md:p-6 shadow-lg mb-4 md:mb-0"
             >
-              <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-2 md:mb-3 text-center md:text-left">
+              <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-2 md:mb-3 text-center md:text-right">
                 {currentStepData.title}
               </h2>
               {currentStepData.duration && (
@@ -308,7 +308,7 @@ export default function Home() {
                   </span>
                 </div>
               )}
-              <p className="text-sm md:text-base text-gray-600 leading-relaxed text-center md:text-left">
+              <p className="text-sm md:text-base text-gray-600 leading-relaxed text-center md:text-right">
                 {currentStepData.description}
               </p>
             </motion.div>
@@ -361,7 +361,7 @@ export default function Home() {
                     </div>
                   ) : (
                     <div className="w-full h-full flex items-center justify-center">
-                      <p className="text-gray-500 text-sm">No media available</p>
+                      <p className="text-gray-500 text-sm">لا توجد وسائط متاحة</p>
                     </div>
                   )}
                 </motion.div>
@@ -389,7 +389,7 @@ export default function Home() {
                 onClick={() => setShowMobileDetails(!showMobileDetails)}
                 className="w-full flex items-center justify-between p-3 bg-gray-50 rounded-lg hover:bg-gray-100 transition-colors"
               >
-                <span className="font-semibold text-gray-700">View details</span>
+                <span className="font-semibold text-gray-700">عرض التفاصيل</span>
                 <ChevronDown
                   className={`w-5 h-5 text-gray-500 transition-transform ${showMobileDetails ? "rotate-180" : ""}`}
                 />
@@ -407,14 +407,14 @@ export default function Home() {
                     <div className="p-3 space-y-4">
                       {currentStepData.image && (
                         <div>
-                          <h4 className="font-semibold text-gray-800 mb-2">Reference illustration</h4>
+                          <h4 className="font-semibold text-gray-800 mb-2">رسم توضيحي مرجعي</h4>
                           <div
                             className="relative w-full h-64 bg-gray-50 rounded-lg overflow-hidden cursor-pointer hover:opacity-90 transition-opacity"
                             onClick={() => handleImageZoom(currentStepData.image!)}
                           >
                             <Image
                               src={currentStepData.image}
-                              alt={`${currentStepData.title} illustration`}
+                              alt={`${currentStepData.title} رسم توضيحي`}
                               fill
                               style={{ objectFit: "contain" }}
                             />
@@ -424,7 +424,7 @@ export default function Home() {
 
                       {/* Description */}
                       <div>
-                        <h4 className="font-semibold text-gray-800 mb-2">Description</h4>
+                        <h4 className="font-semibold text-gray-800 mb-2">الوصف</h4>
                         <p className="text-sm text-gray-600 leading-relaxed">
                           {currentStepData.description}
                         </p>
@@ -464,7 +464,7 @@ export default function Home() {
               <div className="w-full h-full p-4">
                 <Image
                   src={zoomedImage || "/placeholder.svg"}
-                  alt="Zoomed illustration"
+                  alt="رسم توضيحي مكبَّر"
                   fill
                   style={{ objectFit: "contain" }}
                   className="rounded-lg"
